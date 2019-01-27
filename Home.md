@@ -2,7 +2,7 @@
 
 ## Introduction
 
-ChatUtils is a spigot plugin designe to manage your ingame chat
+ChatUtils is a spigot plugin designed to manage your ingame chat
 
 ## Functionalities
 
@@ -24,11 +24,11 @@ ChatUtils is a spigot plugin designe to manage your ingame chat
 
 ## Permissions :
 
-**Note:** All permissions are customisable but by default it's:
+**Note:** All permissions are customisable, by default it's:
 - **chatutils.clear** - to be able to clear chat
 - **chatutils.lock** - to be able to lock/unlock chat
 - **chatutils.bypass** - to be able to talk / use blocked commands when chat is locked
-- **chatutils.history** - to see the history even if chat has cleared
+- **chatutils.history** - to see the history even if chat has been cleared
 - **chatutils.all** - Give all perms listed previouslly 
 
 ## Dependencies:
