@@ -31,6 +31,9 @@ ChatUtils is a spigot plugin designe to manage your ingame chat
 - **chatutils.history** - to see the history even if chat has cleared
 - **chatutils.all** - Give all perms listed previouslly 
 
+## Dependencies:
+**Vault is required**
+
 # Français
 ## Introduction
 
@@ -62,3 +65,6 @@ ChatUtils est un plugin spigot permettant de gérer le chat
 - **chatutils.bypass** - Pour parler envoyer les commandes interdite lorsque le chat est verrouillé
 - **chatutils.history** - Pour voir l'historique du chat même si il est effacé
 - **chatutils.all** - Donne toutes les permissions listée au dessus
+
+## Dépendances:
+**Vault est requis**
